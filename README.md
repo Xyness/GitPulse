@@ -71,13 +71,12 @@ slower page.
 Every D3 component tears its SVG down and redraws on resize instead of doing a proper
 enter/update/exit. At a few hundred nodes it isn't worth the complexity.
 
-Colours are GitHub's own dark palette, and the contribution squares are the same five greens
-as the real thing. Making people relearn what a dark square means would be a waste of
+Colours are GitHub's own dark palette, and the contribution squares are the same five greens as GitHub's own graph. Making people relearn what a dark square means would be a waste of
 everybody's afternoon.
 
 Next.js 14 App Router and Tailwind for the shell. Button, card and tabs started life as
 shadcn/ui, and Radix is still under the tabs. D3 draws anything with an axis. Framer Motion
-only appears in the Wrapped slides; everywhere else things simply turn up. OG images are
+only appears in the Wrapped slides; everywhere else nothing is animated. OG images are
 generated at request time by `@vercel/og`.
 
 ## Contributing
